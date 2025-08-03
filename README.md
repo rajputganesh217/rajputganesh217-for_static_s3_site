@@ -1,0 +1,1 @@
+# rajputganesh217-for_static_s3_site
